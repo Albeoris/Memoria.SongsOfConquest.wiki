@@ -1,0 +1,2 @@
+- You can increase game speed (Default Key: F1).
+- You can [increase the number of skills available when leveling up](https://github.com/Albeoris/Memoria.SongsOfConquest/wiki/Features-Commanders.LevelUp.cfg) (Disabled by default)
